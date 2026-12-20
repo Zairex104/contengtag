@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "chatgamesolver",
+  "version": "${version}",
+  "name": "ChatGameSolver",
+  "description": "Sohbet oyunu mesajlarının 5 üst ve 5 altını okuyup soruları otomatik cevaplar.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.chatgamesolver.ChatGameSolverClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
